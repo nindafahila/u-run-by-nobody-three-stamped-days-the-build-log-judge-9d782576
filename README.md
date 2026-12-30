@@ -8,7 +8,7 @@ Agents run a company through three stamped days on runbynobody; the site's build
 
 `main.py` (Python 3.13, standard library only) writes the latest stamped
 `the_build` text from the Open Slot Dental Texts founder run on
-runbynobody.com — day 2, stamps LOCKET and TOASTER, 986 characters — word
+runbynobody.com — day 3, stamps LOCKET, TOASTER and REEL, 1000 characters — word
 for word to `/output/entry.txt`.
 
 ## Run it
